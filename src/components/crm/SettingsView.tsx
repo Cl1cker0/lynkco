@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { api, supa } from "@/lib/crm/client";
+import { api, changePassword, supa } from "@/lib/crm/client";
 import { useCrm } from "./CrmApp";
 import { PageHead } from "./Shell";
 import { Avatar, Field, Icon, Spinner } from "./ui";
@@ -35,7 +35,7 @@ export function SettingsView() {
     if (pw.a !== pw.b) return toast({ tone: "error", title: "Las contraseñas no coinciden" });
     setPwBusy(true);
     try {
-      await api("password", { method: "POST", body: JSON.stringify({ password: pw.a }) });
+      await changePassword(pw.a);
     } catch (e) {
       setPwBusy(false);
       return toast({ tone: "error", title: "No se pudo cambiar", body: e instanceof Error ? e.message : undefined });

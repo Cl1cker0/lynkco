@@ -43,6 +43,8 @@ export async function api<T = unknown>(path: string, init: RequestInit = {}): Pr
     cache: "no-store",
   });
   if (!res.ok) {
+    // Sesión cerrada en el servidor (p. ej. cambio de contraseña en otro equipo): volver al ingreso.
+    if (res.status === 401) supa().auth.signOut({ scope: "local" }).catch(() => {});
     const j = await res.json().catch(() => ({}));
     throw new ApiError(res.status, j.error || "No se pudo completar la acción");
   }
@@ -75,3 +77,15 @@ export const waLink = (cel?: string | null, text = "") => {
   const n = (cel || "").replace(/\D/g, "").replace(/^591/, "");
   return n ? `https://wa.me/591${n}${text ? `?text=${encodeURIComponent(text)}` : ""}` : "";
 };
+
+// Cambia la contraseña (CRM + correo). El servidor cierra todas las sesiones de la cuenta por
+// seguridad; este dispositivo vuelve a entrar solo con la contraseña nueva para no sacarte.
+export async function changePassword(password: string) {
+  const { data } = await supa().auth.getSession();
+  const email = data.session?.user.email;
+  await api("password", { method: "POST", body: JSON.stringify({ password }) });
+  if (email) {
+    const { error } = await supa().auth.signInWithPassword({ email, password });
+    if (error) throw new Error("Contraseña cambiada. Vuelve a ingresar con la nueva.");
+  }
+}

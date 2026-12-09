@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { api, crmBase, supa } from "@/lib/crm/client";
+import { api, changePassword, crmBase, supa } from "@/lib/crm/client";
 import { codigoLead, modeloLabel, tipoLabel, type Lead } from "@/lib/crm/constants";
 import { gsap } from "@/lib/gsap";
 import { useCrm, type Toast } from "./CrmApp";
@@ -276,7 +276,7 @@ function RecoveryModal({ open, onClose }: { open: boolean; onClose: () => void }
     if (p1 !== p2) return setErr("Las contraseñas no coinciden");
     setBusy(true);
     try {
-      await api("password", { method: "POST", body: JSON.stringify({ password: p1 }) });
+      await changePassword(p1);
     } catch (e) {
       setBusy(false);
       return setErr(e instanceof Error ? e.message : "No se pudo guardar");
