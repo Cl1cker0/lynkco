@@ -1,19 +1,24 @@
 import { NextResponse, type NextRequest } from "next/server";
 
+// Reescritura interna: Next recibe X-Forwarded-Proto https de nginx pero escucha en http;
+// si el protocolo no coincide trata el destino como externo y falla al hacer proxy.
+function interna(req: NextRequest, pathname: string) {
+  const url = req.nextUrl.clone();
+  url.pathname = pathname;
+  url.protocol = "http:";
+  return NextResponse.rewrite(url);
+}
+
 // crm.lynkco.bo sirve la app del CRM (app/crm) en la raíz; en lynkco.bo el CRM no existe.
 export function proxy(req: NextRequest) {
   const host = (req.headers.get("host") || "").split(":")[0].toLowerCase();
   const { pathname } = req.nextUrl;
   if (host.startsWith("crm.")) {
     if (pathname.startsWith("/crm") || /\.[a-z0-9]{2,5}$/i.test(pathname)) return NextResponse.next();
-    const url = req.nextUrl.clone();
-    url.pathname = `/crm${pathname === "/" ? "" : pathname}`;
-    return NextResponse.rewrite(url);
+    return interna(req, `/crm${pathname === "/" ? "" : pathname}`);
   }
   if ((pathname === "/crm" || pathname.startsWith("/crm/")) && process.env.NODE_ENV === "production" && !host.endsWith("localhost")) {
-    const url = req.nextUrl.clone();
-    url.pathname = "/no-encontrada";
-    return NextResponse.rewrite(url);
+    return interna(req, "/no-encontrada");
   }
   return NextResponse.next();
 }
