@@ -151,6 +151,7 @@ grant select on public.buzon_accesos to authenticated;
 do $$ begin
   begin alter publication supabase_realtime add table public.leads; exception when duplicate_object then null; end;
   begin alter publication supabase_realtime add table public.lead_eventos; exception when duplicate_object then null; end;
+  begin alter publication supabase_realtime add table public.perfiles; exception when duplicate_object then null; end;
 end $$;
 alter table public.leads replica identity full;
 

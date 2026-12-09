@@ -72,6 +72,9 @@ async function withBox<T>(cred: Cred, path: string, fn: (c: ImapFlow) => Promise
     throw e instanceof HttpError ? e : new HttpError(404, "Carpeta no encontrada");
   }
   try {
+    // La conexión se reutiliza y no queda en IDLE: NOOP trae los EXISTS/EXPUNGE pendientes
+    // para que el conteo y la lista incluyan los correos que llegaron desde la última vez.
+    await c.noop().catch(() => {});
     return await fn(c);
   } finally {
     lock.release();
