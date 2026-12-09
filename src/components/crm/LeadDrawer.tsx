@@ -31,22 +31,31 @@ export function LeadDrawer({ id, onClose }: { id: string | null; onClose: () => 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
+  // onClose cambia de identidad en cada render (p. ej. al guardar un cambio del lead):
+  // se guarda en una ref para que la animación de entrada corra solo al abrir otro lead.
+  const closeRef = useRef(onClose);
   useEffect(() => {
-    if (!mounted || !panel.current || !id) return;
+    closeRef.current = onClose;
+  });
+  const close = useCallback(() => closeRef.current(), []);
+
+  useEffect(() => {
+    if (!mounted || !panel.current) return;
+    gsap.killTweensOf([panel.current, scrim.current]);
     gsap.fromTo(panel.current, { xPercent: 100 }, { xPercent: 0, duration: 0.7, ease: "expo.out" });
     gsap.fromTo(scrim.current, { opacity: 0 }, { opacity: 1, duration: 0.4 });
     gsap.from(panel.current.querySelectorAll(".dr-in"), { y: 14, opacity: 0, duration: 0.7, stagger: 0.04, ease: "expo.out", delay: 0.12 });
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && !document.querySelector(".crm-modal") && onClose();
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && !document.querySelector(".crm-modal") && closeRef.current();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [mounted, id, onClose]);
+  }, [mounted]);
 
   if (!mounted || typeof document === "undefined") return null;
   return createPortal(
     <>
-      <div ref={scrim} className="crm-drawer-scrim" onClick={onClose} />
+      <div ref={scrim} className="crm-drawer-scrim" onClick={close} />
       <aside ref={panel} className="crm-drawer" role="dialog" aria-modal="true" aria-label="Detalle del lead">
-        <DrawerBody id={mounted} onClose={onClose} />
+        <DrawerBody id={mounted} onClose={close} />
       </aside>
     </>,
     document.body,

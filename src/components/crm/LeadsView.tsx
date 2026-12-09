@@ -63,8 +63,13 @@ export function LeadsView() {
   // Abrir un lead desde un enlace (correo de aviso: ?lead=<id>).
   useEffect(() => {
     const id = sp.get("lead");
-    if (id) openLead(id);
-  }, [sp, openLead]);
+    if (!id) return;
+    openLead(id);
+    // Se quita del enlace para que no vuelva a abrirse al cerrar o al cambiar filtros.
+    const n = new URLSearchParams(sp.toString());
+    n.delete("lead");
+    router.replace(`${pathname}${n.size ? "?" + n.toString() : ""}`, { scroll: false });
+  }, [sp, openLead, router, pathname]);
 
   const fuentes = useMemo(() => [...new Set(leads.map((l) => l.fuente))].sort(), [leads]);
   const filtered = useMemo(() => {
