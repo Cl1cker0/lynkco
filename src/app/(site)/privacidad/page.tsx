@@ -20,7 +20,7 @@ export default function Page() {
       <h2>Cookies y medición</h2>
       <p>Si aceptas las cookies, usamos Google Analytics y Meta Pixel para medir visitas y mejorar nuestros anuncios. Si no las aceptas, el sitio funciona igual.</p>
       <h2>Tus derechos</h2>
-      <p>Puedes pedir que corrijamos o borremos tus datos escribiéndonos por WhatsApp o en cualquiera de nuestros showrooms.</p>
+      <p>Puedes pedir que corrijamos o borremos tus datos escribiéndonos a <a className="link-underline" href="mailto:contacto@lynkco.bo">contacto@lynkco.bo</a>, por WhatsApp o en cualquiera de nuestros showrooms.</p>
     </article>
   );
 }

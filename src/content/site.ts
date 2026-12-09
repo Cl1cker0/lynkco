@@ -10,7 +10,7 @@ export const site = {
   // Número nacional de WhatsApp Business: pendiente (Harrison lo envía la próxima semana).
   // Formato internacional sin "+" ni espacios, p. ej. "59170000000".
   whatsappNumber: "",
-  leadEmail: "", // pendiente
+  email: "contacto@lynkco.bo",
   social: [
     { name: "Facebook", href: "https://www.facebook.com/lynkcobolivia" },
     { name: "Instagram", href: "https://www.instagram.com/lynkcobolivia/" },

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "@/content/site";
+import { EmailLink } from "@/components/EmailLink";
 
 const icons: Record<string, React.ReactNode> = {
   Facebook: <path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l1-4h-4V8.6c0-.4.3-.6.6-.6z" />,
@@ -38,7 +39,9 @@ export function SiteFooter() {
         </nav>
 
         <div className="flex flex-col gap-4">
-          <p className="text-[var(--text-sm)] text-ink-2">Síguenos</p>
+          <p className="text-[var(--text-sm)] text-ink-2">Contacto</p>
+          <EmailLink source="footer" className="link-underline self-start text-[length:var(--text-md)] text-ink hover:text-ink" />
+          <p className="mt-4 text-[var(--text-sm)] text-ink-2">Síguenos</p>
           <ul className="flex gap-3">
             {site.social.map((s) => (
               <li key={s.name}>

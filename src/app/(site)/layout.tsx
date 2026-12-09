@@ -29,6 +29,8 @@ const orgJsonLd = {
   description: site.description,
   url: site.url,
   areaServed: "Bolivia",
+  email: site.email,
+  contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: site.email, areaServed: "BO", availableLanguage: ["es", "en"] },
   sameAs: site.social.map((s) => s.href).filter(Boolean),
 };
 

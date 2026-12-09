@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Locator, LocatorFromParams } from "@/components/Locator";
 import { supportMessage, locations } from "@/content/site";
 import { CloseBand } from "@/components/CloseBand";
+import { EmailLink } from "@/components/EmailLink";
 
 export const metadata: Metadata = {
   title: "Showrooms y Servicio",
@@ -30,7 +31,12 @@ export default function Page() {
         <div className="container-site flex flex-col gap-14 pb-24 md:pb-32">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-end">
             <h1 className="max-w-[16ch] text-[length:var(--text-3xl)]">{supportMessage.title}</h1>
-            <p className="max-w-[48ch] text-ink-2">{supportMessage.body}</p>
+            <div className="flex max-w-[48ch] flex-col gap-3">
+              <p className="text-ink-2">{supportMessage.body}</p>
+              <p className="text-ink-2">
+                ¿Prefieres escribirnos? <EmailLink source="showrooms" className="link-underline text-ink" />
+              </p>
+            </div>
           </div>
           <Suspense fallback={<Locator />}>
             <LocatorFromParams />
