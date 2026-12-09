@@ -1,0 +1,369 @@
+/* Hallmark · v2.0.0 · theme: custom · idea: "a night showroom in Santa Cruz where the paint you choose lights the room" · vibe: "nocturnal, exact, Scandinavian, quietly expensive" · brand: Lynk & Co (spec 2026-12-04, pinned by client brief) · paper: dark oklch(17% 0.004 170) with light bands · accent: brand turquoise #13f8c7 · faces: Albert Sans (stand-in for proprietary Lynkco Display) · posture: restrained · axes: dark/grotesk-sans/chromatic-turquoise · hero: full-bleed film, head bottom-left, models on the right · nav: edge-aligned logo, links right, one turquoise action, Swedish technology badge · footer: logo and GA endorsement, link column, social icons · signature: colour selector, paint name set huge behind the car */
+/* Hallmark · critique: near-black with one bright accent is pinned by the client brief and by the brand CSS; variety comes from the light bands and the paints themselves, never from more accents. */
+@import "tailwindcss";
+
+:root {
+  /* Paper and ink, dark (default) */
+  --color-paper: oklch(17% 0.004 170);
+  --color-paper-2: oklch(21% 0.006 170);
+  --color-paper-3: oklch(26% 0.008 170);
+  --color-ink: oklch(96% 0.005 170);
+  --color-ink-2: oklch(80% 0.008 170);
+  --color-muted: oklch(68% 0.01 170);
+  --color-rule: oklch(34% 0.01 170);
+  --color-dim: oklch(55% 0.01 170);
+  --color-field-edge: oklch(52% 0.01 170);
+  /* Light bands */
+  --color-light: oklch(95.5% 0.005 170);
+  --color-light-2: oklch(91% 0.007 170);
+  --color-light-ink: oklch(20% 0.01 170);
+  --color-light-muted: oklch(45% 0.012 170);
+  --color-light-rule: oklch(84% 0.008 170);
+  /* Brand signal */
+  --color-accent: oklch(88.5% 0.178 169);
+  --color-accent-hover: oklch(85.5% 0.18 169);
+  --color-accent-ink: oklch(19% 0.03 175);
+  --color-accent-deep: oklch(52% 0.11 172);
+  --color-focus: oklch(88% 0.19 169);
+  --color-whatsapp: oklch(72% 0.19 150);
+  --color-error: oklch(78% 0.14 30);
+  --color-scrim: oklch(10% 0.004 170);
+  --color-scrim-soft: oklch(10% 0.004 170 / 0.15);
+  --color-scrim-strong: oklch(10% 0.004 170 / 0.72);
+  --color-gold: oklch(82% 0.115 84);
+  --color-se-blue: oklch(48% 0.13 245);
+  --color-se-yellow: oklch(86% 0.17 92);
+  --color-line-on-dark: oklch(96% 0.005 170 / 0.45);
+  --color-wash-on-dark: oklch(96% 0.005 170 / 0.08);
+  --color-line-on-light: oklch(20% 0.01 170 / 0.35);
+  --color-wash-on-light: oklch(20% 0.01 170 / 0.05);
+  --color-underline: oklch(96% 0.005 170 / 0.4);
+
+  --font-body: var(--font-albert), "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale (1.25 from 16px) */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5625rem;
+  --text-xl: 1.953rem;
+  --text-2xl: 2.441rem;
+  --text-3xl: clamp(2.441rem, 4.2vw, 3.815rem);
+  --text-display: clamp(3rem, 7.2vw, 6.5rem);
+  --text-figure: clamp(2.75rem, 5vw, 4.5rem);
+  --text-giant: clamp(7rem, 24vw, 22rem);
+
+  /* Space */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --container: 1360px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --nav-h: 72px;
+  --radius-control: 999px;
+  --radius-card: 14px;
+  --radius-media: 10px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+}
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-gold: var(--color-gold);
+  --color-paper-2: var(--color-paper-2);
+  --color-paper-3: var(--color-paper-3);
+  --color-ink: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-muted: var(--color-muted);
+  --color-rule: var(--color-rule);
+  --color-dim: var(--color-dim);
+  --color-field-edge: var(--color-field-edge);
+  --color-light: var(--color-light);
+  --color-light-2: var(--color-light-2);
+  --color-light-ink: var(--color-light-ink);
+  --color-light-muted: var(--color-light-muted);
+  --color-light-rule: var(--color-light-rule);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-accent-deep: var(--color-accent-deep);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-error: var(--color-error);
+  --color-scrim: var(--color-scrim);
+  --font-sans: var(--font-body);
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  overflow-x: clip;
+  scrollbar-color: var(--color-rule) var(--color-paper);
+  scroll-padding-top: calc(var(--nav-h) + var(--space-md));
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  overflow-x: clip;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+p { text-wrap: pretty; }
+
+::selection { background: var(--color-accent); color: var(--color-accent-ink); }
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+  transition: none;
+}
+:where(input, select, textarea):focus-visible { outline-offset: -2px; }
+.on-light :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline-color: var(--color-light-ink); }
+
+.container-site {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.figure-num {
+  font-weight: 300;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+
+/* Buttons: one filled primary style across the site */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 48px;
+  padding: 0 var(--space-lg);
+  border-radius: var(--radius-control);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+.btn:active { transform: translateY(1px); }
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn-primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn-primary:hover { background: var(--color-accent-hover); }
+.btn-ghost { border: 1px solid var(--color-line-on-dark); color: var(--color-ink); }
+.btn-ghost:hover { border-color: var(--color-ink); background: var(--color-wash-on-dark); }
+.on-light .btn-ghost { border-color: var(--color-line-on-light); color: var(--color-light-ink); }
+.on-light .btn-ghost:hover { border-color: var(--color-light-ink); background: var(--color-wash-on-light); }
+
+.link-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--color-underline);
+  transition: text-decoration-color var(--dur-short) var(--ease-out);
+}
+.link-underline:hover { text-decoration-color: var(--color-accent); }
+
+.hero-scrim {
+  background:
+    linear-gradient(to bottom, var(--color-scrim-strong) 0%, transparent 24%),
+    linear-gradient(to top, var(--color-paper) 0%, var(--color-scrim-strong) 32%, transparent 70%),
+    var(--color-scrim-soft);
+}
+
+.on-light {
+  background: var(--color-light);
+  color: var(--color-light-ink);
+}
+
+@media (max-width: 22.5rem) {
+  :root { --text-display: 2.5rem; }
+}
+
+/* Media that only plays when motion is welcome */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .motion-video { display: none; }
+}
+
+/* Content stays visible without scripts: reveals only hide once JS marks the page ready. */
+.js-ready [data-reveal] { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .js-ready [data-reveal] { opacity: 1; }
+}
+
+/* Burger: dos líneas que giran hasta formar la X */
+.burger:focus:not(:focus-visible) { outline: none; }
+.burger-line {
+  position: absolute;
+  left: 0;
+  height: 1.6px;
+  width: 100%;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 520ms var(--ease-out), width 520ms var(--ease-out);
+}
+.burger-line.bottom-0 { width: 64%; left: auto; right: 0; }
+.burger:hover .burger-line.bottom-0 { width: 100%; }
+.burger[data-open] .burger-line.top-0 { transform: translateY(5.2px) rotate(45deg); }
+.burger[data-open] .burger-line.bottom-0 { width: 100%; transform: translateY(-5.2px) rotate(-45deg); }
+
+.menu-glow {
+  background: radial-gradient(70% 60% at 85% 0%, oklch(96% 0.005 170 / 0.07), transparent 70%);
+}
+
+/* Pilares: con JS y movimiento permitido, recorrido fijo; si no, apilados. */
+.pillars-pin { display: none; }
+.pillars-stack { display: flex; }
+.js-ready .pillars-pin { display: flex; }
+.js-ready .pillars-stack { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js-ready .pillars-pin { display: none; }
+.pillars-stack { display: flex; }
+  .js-ready .pillars-stack { display: flex; }
+}
+@keyframes pillar-in {
+  from { opacity: 0; transform: translateY(18px); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+.pillar-in > * { animation: pillar-in 700ms var(--ease-out) both; }
+.pillar-in > :nth-child(2) { animation-delay: 90ms; }
+.pillar-in > :nth-child(3) { animation-delay: 180ms; }
+
+/* Deslizadores de la calculadora: línea fina con relleno y punto blanco */
+.range { appearance: none; -webkit-appearance: none; width: 100%; height: 28px; background: transparent; cursor: pointer; --p: 50%; }
+.range::-webkit-slider-runnable-track { height: 2px; border-radius: 2px; background: linear-gradient(to right, var(--color-ink) var(--p), var(--color-rule) var(--p)); }
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 22px; height: 22px; margin-top: -10px; border-radius: 50%;
+  background: var(--color-ink); box-shadow: 0 0 0 6px oklch(96% 0.005 170 / 0.08);
+  transition: box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+}
+.range:hover::-webkit-slider-thumb { box-shadow: 0 0 0 9px oklch(96% 0.005 170 / 0.1); }
+.range:active::-webkit-slider-thumb { transform: scale(1.1); box-shadow: 0 0 0 12px oklch(96% 0.005 170 / 0.12); }
+.range::-moz-range-track { height: 2px; border-radius: 2px; background: var(--color-rule); }
+.range::-moz-range-progress { height: 2px; border-radius: 2px; background: var(--color-ink); }
+.range::-moz-range-thumb { width: 22px; height: 22px; border: 0; border-radius: 50%; background: var(--color-ink); box-shadow: 0 0 0 6px oklch(96% 0.005 170 / 0.08); }
+.range:focus-visible { outline-offset: 6px; }
+input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; }
+.calc-glow { background: radial-gradient(80% 50% at 100% 0%, oklch(96% 0.005 170 / 0.06), transparent 70%); }
+
+/* Cierre del modelo: la foto nace del fondo oscuro de la página */
+.closing-scrim {
+  background:
+    linear-gradient(180deg, var(--color-paper) 0%, oklch(17% 0.004 170 / 0.55) 22%, transparent 48%),
+    linear-gradient(0deg, var(--color-paper) 0%, transparent 10%);
+}
+@media (min-width: 48rem) {
+  .closing-scrim {
+    background:
+      linear-gradient(180deg, var(--color-paper) 0%, oklch(17% 0.004 170 / 0.92) 16%, oklch(17% 0.004 170 / 0.7) 34%, oklch(17% 0.004 170 / 0.25) 52%, transparent 64%),
+      linear-gradient(0deg, var(--color-paper) 0%, transparent 9%);
+  }
+}
+
+/* Cierre con el texto a la izquierda: en móvil la foto va debajo del texto. */
+.closing-scrim-left {
+  background:
+    linear-gradient(180deg, var(--color-paper) 0%, transparent 22%),
+    linear-gradient(0deg, var(--color-paper) 0%, transparent 12%);
+}
+@media (min-width: 80rem) {
+  .closing-scrim-left {
+    background:
+      linear-gradient(90deg, var(--color-paper) 0%, oklch(17% 0.004 170 / 0.85) 24%, oklch(17% 0.004 170 / 0.35) 44%, transparent 58%),
+      linear-gradient(180deg, var(--color-paper) 0%, transparent 14%),
+      linear-gradient(0deg, var(--color-paper) 0%, transparent 14%);
+  }
+}
+
+/* Garantía en la home: la foto se funde con la página abajo y a la izquierda. */
+.warranty-scrim {
+  background:
+    linear-gradient(0deg, var(--color-paper) 0%, transparent 45%),
+    linear-gradient(180deg, var(--color-paper) 0%, transparent 18%);
+}
+@media (min-width: 48rem) {
+  .warranty-scrim {
+    background:
+      linear-gradient(90deg, var(--color-paper) 0%, oklch(17% 0.004 170 / 0.6) 14%, transparent 40%),
+      linear-gradient(0deg, var(--color-paper) 0%, oklch(17% 0.004 170 / 0.6) 22%, transparent 45%),
+      linear-gradient(180deg, var(--color-paper) 0%, transparent 16%);
+  }
+}
+
+/* Panel "Todos los ángulos": el propio dialog hace de velo, para poder animarlo. */
+.angles-dialog {
+  --scrim: 1;
+  background: oklch(8% 0.004 170 / calc(var(--scrim) * 0.72));
+  backdrop-filter: blur(calc(var(--scrim) * 6px));
+}
+.angles-dialog::backdrop { background: transparent; }
+
+/* Ahorro del 08: el video se funde con el panel (abajo en móvil, a la izquierda en escritorio). */
+.energy-fade {
+  background: linear-gradient(to bottom, transparent 45%, var(--color-paper-2) 98%);
+}
+@media (min-width: 64rem) {
+  .energy-fade {
+    background:
+      linear-gradient(to right, var(--color-paper-2) 0%, oklch(21% 0.006 170 / 0.85) 22%, oklch(21% 0.006 170 / 0.3) 45%, transparent 65%),
+      linear-gradient(to top, oklch(21% 0.006 170 / 0.35), transparent 40%);
+  }
+}
+
+/* Pop-up promocional: entrada suave del fondo, la tarjeta y la foto */
+@keyframes popup-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes popup-rise { from { opacity: 0; transform: translateY(24px) scale(0.985); } to { opacity: 1; transform: none; } }
+@keyframes popup-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+.popup-scrim { animation: popup-fade 420ms var(--ease-out) both; }
+.popup-card { animation: popup-rise 640ms var(--ease-out) 60ms both; }
+.popup-image { animation: popup-zoom 1600ms var(--ease-out) both; }
+/* El diálogo recibe el foco al abrir; el anillo queda para los botones. */
+.popup-card:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  .popup-scrim, .popup-card, .popup-image { animation: none; }
+}

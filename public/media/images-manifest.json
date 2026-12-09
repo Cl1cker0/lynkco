@@ -1,0 +1,554 @@
+[
+ {
+  "path": "/media/z20/colors/ext-beige.webp",
+  "w": 1348,
+  "h": 450,
+  "bytes": 47850,
+  "source": "z20/Z20 - 100_ electric/vehicle selector Website exterior/Z20 - exterior biege.webp",
+  "alt": "Lynk & Co Z20 beige, vista lateral"
+ },
+ {
+  "path": "/media/z20/colors/ext-plata.webp",
+  "w": 1348,
+  "h": 450,
+  "bytes": 50166,
+  "source": "z20/Z20 - 100_ electric/vehicle selector Website exterior/Z20 - exterior silver.png",
+  "alt": "Lynk & Co Z20 plata, vista lateral"
+ },
+ {
+  "path": "/media/z20/colors/ext-blanco.webp",
+  "w": 1348,
+  "h": 450,
+  "bytes": 47182,
+  "source": "z20/Z20 - 100_ electric/vehicle selector Website exterior/Z20 - exterior blanco.webp",
+  "alt": "Lynk & Co Z20 blanco, vista lateral"
+ },
+ {
+  "path": "/media/z20/colors/ext-gris.webp",
+  "w": 1348,
+  "h": 450,
+  "bytes": 47874,
+  "source": "z20/Z20 - 100_ electric/vehicle selector Website exterior/Z20 - exterior Gris.webp",
+  "alt": "Lynk & Co Z20 gris, vista lateral"
+ },
+ {
+  "path": "/media/z20/colors/int-beige.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 91162,
+  "source": "z20/Z20 - 100_ electric/Interior/z20 - interior beige.webp",
+  "alt": "Interior beige del Lynk & Co Z20"
+ },
+ {
+  "path": "/media/z20/colors/int-gris.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 96400,
+  "source": "z20/Z20 - 100_ electric/Interior/z20 - grey interior.webp",
+  "alt": "Interior gris del Lynk & Co Z20"
+ },
+ {
+  "path": "/media/08/colors/ext-negro.webp",
+  "w": 1300,
+  "h": 600,
+  "bytes": 84278,
+  "source": "08/08 - Hybrid/Website exterior colour selector/Negro_Centelleante.webp",
+  "alt": "Lynk & Co 08 negro"
+ },
+ {
+  "path": "/media/08/colors/ext-blanco.webp",
+  "w": 1300,
+  "h": 600,
+  "bytes": 89766,
+  "source": "08/08 - Hybrid/Website exterior colour selector/Blanco_Cristal.webp",
+  "alt": "Lynk & Co 08 blanco"
+ },
+ {
+  "path": "/media/08/colors/ext-gris.webp",
+  "w": 1300,
+  "h": 600,
+  "bytes": 86794,
+  "source": "08/08 - Hybrid/Website exterior colour selector/Gris_Tormenta.webp",
+  "alt": "Lynk & Co 08 gris"
+ },
+ {
+  "path": "/media/08/colors/int-gris.webp",
+  "w": 1920,
+  "h": 1280,
+  "bytes": 131996,
+  "source": "08/08 - Hybrid/08 - interior higlhgihted airbag_files/interior-4-scaled.jpg",
+  "alt": "Interior gris del Lynk & Co 08"
+ },
+ {
+  "path": "/media/z20/features/exterior-front.webp",
+  "w": 1536,
+  "h": 1024,
+  "bytes": 147608,
+  "source": "z20/Z20 - 100_ electric/Exterior/PHOTO-2026-12-02-10-53-47.jpg",
+  "alt": "Lynk & Co Z20 beige en el showroom, vista frontal tres cuartos"
+ },
+ {
+  "path": "/media/z20/features/exterior-drive.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 96092,
+  "source": "z20/Z20 - 100_ electric/Exterior/PHOTO-2026-12-02-10-54-08.jpg",
+  "alt": "Lynk & Co Z20 blanco en movimiento"
+ },
+ {
+  "path": "/media/z20/features/exterior-side.webp",
+  "w": 1280,
+  "h": 960,
+  "bytes": 93238,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/c43d5267-d29a-4a47-b10e-75134e3a1f2b40543ad341c7ad9b85737cf1254c2d0f.jpg",
+  "alt": "Lynk & Co Z20 gris de perfil en la calle"
+ },
+ {
+  "path": "/media/z20/features/exterior-white-side.webp",
+  "w": 1280,
+  "h": 960,
+  "bytes": 96082,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/70c78ba2-ee4b-4e8e-80cc-0a674dea1d8540543ad341c7ad9b85737cf1254c2d0f.jpg",
+  "alt": "Lynk & Co Z20 blanco de perfil"
+ },
+ {
+  "path": "/media/z20/features/bird-eye.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 199632,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 bird eye view.webp",
+  "alt": "Lynk & Co Z20 visto desde arriba sobre asfalto mojado"
+ },
+ {
+  "path": "/media/z20/features/panoramic-roof.webp",
+  "w": 1536,
+  "h": 1024,
+  "bytes": 129260,
+  "source": "z20/Z20 - 100_ electric/Interior/PHOTO-2026-12-02-10-53-59.jpg",
+  "alt": "Techo panorámico y asientos beige del Z20"
+ },
+ {
+  "path": "/media/z20/features/seats-bed.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 38708,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-3.jpg",
+  "alt": "Asientos traseros abatidos del Z20 formando una cama"
+ },
+ {
+  "path": "/media/z20/features/rear-seats.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 38812,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-4.jpg",
+  "alt": "Asiento trasero del Z20 con apoyabrazos"
+ },
+ {
+  "path": "/media/z20/features/rear-bench.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 29566,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-1.jpg",
+  "alt": "Asientos beige del Z20 vistos desde la puerta"
+ },
+ {
+  "path": "/media/z20/features/climate.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 86452,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - air conditioning .webp",
+  "alt": "Climatización del Z20"
+ },
+ {
+  "path": "/media/z20/features/screen.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 85700,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - large screen 15.4_ and 2.5k resolution.jpg",
+  "alt": "Pantalla central de 15,4 pulgadas del Z20"
+ },
+ {
+  "path": "/media/z20/features/ambient-light.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 59672,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - infinite light.webp",
+  "alt": "Tablero del Z20 con iluminación ambiental"
+ },
+ {
+  "path": "/media/z20/features/sound.webp",
+  "w": 1920,
+  "h": 1080,
+  "bytes": 432086,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - Harmon Kardon Sound system.webp",
+  "alt": "Vista superior del Z20 con la distribución de altavoces"
+ },
+ {
+  "path": "/media/z20/features/steering.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 43220,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-2.jpg",
+  "alt": "Volante y pantalla del Z20"
+ },
+ {
+  "path": "/media/z20/features/safety-active.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 111772,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - active safetty.webp",
+  "alt": "Radares de asistencia del Z20"
+ },
+ {
+  "path": "/media/z20/features/safety-body.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 108348,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - passive safety .webp",
+  "alt": "Estructura de alta resistencia del Z20"
+ },
+ {
+  "path": "/media/z20/features/battery.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 101942,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 battery safety.webp",
+  "alt": "Batería del Z20"
+ },
+ {
+  "path": "/media/z20/features/trunk.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 43452,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - nordic safety standards.webp",
+  "alt": "Maletero del Z20 con los asientos abatidos"
+ },
+ {
+  "path": "/media/z20/gallery/01.webp",
+  "w": 1536,
+  "h": 1024,
+  "bytes": 147608,
+  "source": "z20/Z20 - 100_ electric/Exterior/PHOTO-2026-12-02-10-53-47.jpg",
+  "alt": "Lynk & Co Z20 beige en el showroom, vista frontal tres cuartos"
+ },
+ {
+  "path": "/media/z20/gallery/02.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 96092,
+  "source": "z20/Z20 - 100_ electric/Exterior/PHOTO-2026-12-02-10-54-08.jpg",
+  "alt": "Lynk & Co Z20 blanco en movimiento"
+ },
+ {
+  "path": "/media/z20/gallery/03.webp",
+  "w": 1536,
+  "h": 1024,
+  "bytes": 129260,
+  "source": "z20/Z20 - 100_ electric/Interior/PHOTO-2026-12-02-10-53-59.jpg",
+  "alt": "Techo panorámico y asientos beige del Z20"
+ },
+ {
+  "path": "/media/z20/gallery/04.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 60610,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - large screen 15.4_ and 2.5k resolution.jpg",
+  "alt": "Pantalla central de 15,4 pulgadas del Z20"
+ },
+ {
+  "path": "/media/z20/gallery/05.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 45588,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - infinite light.webp",
+  "alt": "Tablero del Z20 con iluminación ambiental"
+ },
+ {
+  "path": "/media/z20/gallery/06.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 138764,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 bird eye view.webp",
+  "alt": "Lynk & Co Z20 visto desde arriba sobre asfalto mojado"
+ },
+ {
+  "path": "/media/z20/gallery/07.webp",
+  "w": 1600,
+  "h": 900,
+  "bytes": 318456,
+  "source": "z20/Z20 - 100_ electric/Features/Z20 - Harmon Kardon Sound system.webp",
+  "alt": "Vista superior del Z20 con la distribución de altavoces"
+ },
+ {
+  "path": "/media/z20/gallery/08.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 38708,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-3.jpg",
+  "alt": "Asientos traseros abatidos del Z20 formando una cama"
+ },
+ {
+  "path": "/media/z20/gallery/09.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 38812,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-4.jpg",
+  "alt": "Asiento trasero del Z20 con apoyabrazos"
+ },
+ {
+  "path": "/media/z20/gallery/10.webp",
+  "w": 1280,
+  "h": 960,
+  "bytes": 93238,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/c43d5267-d29a-4a47-b10e-75134e3a1f2b40543ad341c7ad9b85737cf1254c2d0f.jpg",
+  "alt": "Lynk & Co Z20 gris de perfil en la calle"
+ },
+ {
+  "path": "/media/z20/gallery/11.webp",
+  "w": 1280,
+  "h": 960,
+  "bytes": 96082,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/70c78ba2-ee4b-4e8e-80cc-0a674dea1d8540543ad341c7ad9b85737cf1254c2d0f.jpg",
+  "alt": "Lynk & Co Z20 blanco de perfil"
+ },
+ {
+  "path": "/media/z20/gallery/12.webp",
+  "w": 1100,
+  "h": 733,
+  "bytes": 43220,
+  "source": "z20/Z20 - 100_ electric/Photoshoots/6-2.jpg",
+  "alt": "Volante y pantalla del Z20"
+ },
+ {
+  "path": "/media/08/features/exterior-black.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 50532,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Negro/08 - negro 1.webp",
+  "alt": "Lynk & Co 08 negro, vista trasera tres cuartos"
+ },
+ {
+  "path": "/media/08/features/exterior-white.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 44890,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 1.webp",
+  "alt": "Lynk & Co 08 blanco con techo negro, vista trasera"
+ },
+ {
+  "path": "/media/08/features/exterior-grey.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 48610,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Gris/08 - gris 9.webp",
+  "alt": "Lynk & Co 08 gris con techo negro y llantas de aleación"
+ },
+ {
+  "path": "/media/08/features/lights.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 66714,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Negro/08 - negro 2.webp",
+  "alt": "Faro y llanta del Lynk & Co 08"
+ },
+ {
+  "path": "/media/08/features/roof-top.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 126388,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 10.webp",
+  "alt": "Lynk & Co 08 visto desde arriba con su techo panorámico"
+ },
+ {
+  "path": "/media/08/features/mirror.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 23650,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 4.webp",
+  "alt": "Detalle del espejo del Lynk & Co 08"
+ },
+ {
+  "path": "/media/08/features/cabin-glass.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 35348,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 7.webp",
+  "alt": "Cabina del 08 vista a través del vidrio con luz ambiental"
+ },
+ {
+  "path": "/media/08/features/seats-front.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 50274,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 1.webp",
+  "alt": "Asientos delanteros del 08 con techo panorámico"
+ },
+ {
+  "path": "/media/08/features/console.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 40848,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 2.webp",
+  "alt": "Consola central del 08"
+ },
+ {
+  "path": "/media/08/features/cockpit.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 36562,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 3.webp",
+  "alt": "Puesto de conducción del 08"
+ },
+ {
+  "path": "/media/08/features/screen.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 59260,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 5.webp",
+  "alt": "Pantalla central del 08 con luz ambiental"
+ },
+ {
+  "path": "/media/08/features/sound.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 122520,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 6.webp",
+  "alt": "Detalle de altavoz y materiales del 08"
+ },
+ {
+  "path": "/media/08/features/overhead.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 28388,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 7.webp",
+  "alt": "Vista superior de los asientos del 08"
+ },
+ {
+  "path": "/media/08/features/rear-seats.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 48438,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 8.webp",
+  "alt": "Asiento trasero del 08"
+ },
+ {
+  "path": "/media/08/features/cabin-wide.webp",
+  "w": 1920,
+  "h": 1280,
+  "bytes": 131996,
+  "source": "08/08 - Hybrid/08 - interior higlhgihted airbag_files/interior-4-scaled.jpg",
+  "alt": "Asientos delanteros y techo del 08"
+ },
+ {
+  "path": "/media/08/features/side-white.webp",
+  "w": 1920,
+  "h": 1280,
+  "bytes": 68872,
+  "source": "08/08 - Hybrid/08 - interior higlhgihted airbag_files/08_-360_chrystal-white_019-scaled.png",
+  "alt": "Lynk & Co 08 blanco de perfil"
+ },
+ {
+  "path": "/media/08/features/ncap-family.webp",
+  "w": 1600,
+  "h": 1500,
+  "bytes": 108950,
+  "source": "08/08 - Hybrid/Lynk and co ecuador/08 - kid and 5 star euro NCAP.webp",
+  "alt": "Familia junto al Lynk & Co 08, cinco estrellas Euro NCAP"
+ },
+ {
+  "path": "/media/08/gallery/01.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 50532,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Negro/08 - negro 1.webp",
+  "alt": "Lynk & Co 08 negro, vista trasera tres cuartos"
+ },
+ {
+  "path": "/media/08/gallery/02.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 44890,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 1.webp",
+  "alt": "Lynk & Co 08 blanco con techo negro, vista trasera"
+ },
+ {
+  "path": "/media/08/gallery/03.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 48610,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Gris/08 - gris 9.webp",
+  "alt": "Lynk & Co 08 gris con techo negro y llantas de aleación"
+ },
+ {
+  "path": "/media/08/gallery/04.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 126388,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 10.webp",
+  "alt": "Lynk & Co 08 visto desde arriba con su techo panorámico"
+ },
+ {
+  "path": "/media/08/gallery/05.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 66714,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Negro/08 - negro 2.webp",
+  "alt": "Faro y llanta del Lynk & Co 08"
+ },
+ {
+  "path": "/media/08/gallery/06.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 35348,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 7.webp",
+  "alt": "Cabina del 08 vista a través del vidrio con luz ambiental"
+ },
+ {
+  "path": "/media/08/gallery/07.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 36562,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 3.webp",
+  "alt": "Puesto de conducción del 08"
+ },
+ {
+  "path": "/media/08/gallery/08.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 59260,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 5.webp",
+  "alt": "Pantalla central del 08 con luz ambiental"
+ },
+ {
+  "path": "/media/08/gallery/09.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 28388,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 7.webp",
+  "alt": "Vista superior de los asientos del 08"
+ },
+ {
+  "path": "/media/08/gallery/10.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 50274,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 1.webp",
+  "alt": "Asientos delanteros del 08 con techo panorámico"
+ },
+ {
+  "path": "/media/08/gallery/11.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 122520,
+  "source": "08/08 - Hybrid/Photoshoot/Interior/Grey/08 - interior black 6.webp",
+  "alt": "Detalle de altavoz y materiales del 08"
+ },
+ {
+  "path": "/media/08/gallery/12.webp",
+  "w": 1136,
+  "h": 639,
+  "bytes": 23650,
+  "source": "08/08 - Hybrid/Photoshoot/Exterior/Blanco/08 - blanco 4.webp",
+  "alt": "Detalle del espejo del Lynk & Co 08"
+ }
+]

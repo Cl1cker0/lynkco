@@ -1,0 +1,42 @@
+# Publica lynkco.bo en el servidor con cada push a main (o a mano desde la pestaña Actions).
+# No usa claves guardadas: GitHub firma un token OIDC que el servidor verifica (repo + rama main).
+# El servidor descarga este commit, instala, compila y recarga PM2 sin caída.
+# Si la compilación falla o la versión nueva no responde, el sitio sigue/vuelve a la versión anterior.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    name: Deploy a lynkco.bo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Publicar en el servidor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          OIDC=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=lynkco-deploy" | jq -r .value)
+          curl -sS -N --fail-with-body --max-time 1150 -X POST https://lynkco.bo/_deploy \
+            -H "Authorization: Bearer $OIDC" -H "X-GitHub-Token: $GH_TOKEN" | grep -v '^: \.$' | tee deploy.log
+          tail -n 1 deploy.log | grep -qx '::deploy-exit::0'
+
+      - name: Verificar sitio
+        run: |
+          for path in / /z20 /08 /test-drive; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://lynkco.bo$path")
+            echo "$path -> $code"; [ "$code" = 200 ]
+          done
