@@ -1,4 +1,5 @@
 -- CRM Lynk & Co Bolivia: equipo, leads, historial y acceso a buzones.
+-- Después de este archivo corre 002_seguridad.sql (permisos mínimos y funciones fuera de la API).
 begin;
 
 -- ===== Equipo =====
