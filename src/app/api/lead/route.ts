@@ -2,10 +2,12 @@ import { NextResponse } from "next/server";
 import { appendFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import { isBolivianPhone } from "@/lib/validate";
+import { fuenteDe } from "@/lib/crm/fuente";
+import { notifyNewLead } from "@/lib/crm/notify";
 
 // Recibe las solicitudes de cotización y test drive.
-// Cada lead queda guardado (data/leads.jsonl) y, si están configurados, se reenvía al
-// distribuidor nacional de leads por webhook (LEAD_WEBHOOK_URL) y/o correo (pendiente).
+// Cada lead se guarda en Supabase (CRM) y se avisa por correo al equipo; si Supabase falla,
+// queda en data/leads.jsonl. Opcional: reenvío por webhook (LEAD_WEBHOOK_URL).
 const MAX = 2000;
 const clean = (v: unknown, max = 300) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
@@ -68,14 +70,20 @@ export async function POST(req: Request) {
     try {
       const { fecha_hora: _f, tipo_consulta, ...rest } = lead;
       void _f;
+      const fuente = fuenteDe(lead.origen);
       const res = await fetch(`${sbUrl}/rest/v1/leads`, {
         method: "POST",
-        headers: { apikey: sbKey, Authorization: `Bearer ${sbKey}`, "Content-Type": "application/json", Prefer: "return=minimal" },
-        body: JSON.stringify({ ...rest, tipo: tipo_consulta, version: rest.version || null, correo: rest.correo || null }),
+        headers: { apikey: sbKey, Authorization: `Bearer ${sbKey}`, "Content-Type": "application/json", Prefer: "return=representation" },
+        body: JSON.stringify({ ...rest, tipo: tipo_consulta, version: rest.version || null, correo: rest.correo || null, fuente, canal: "web" }),
         signal: AbortSignal.timeout(5000),
       });
       saved = res.ok;
       if (!res.ok) console.error("lead: supabase respondió", res.status, (await res.text()).slice(0, 300));
+      else {
+        const [row] = await res.json();
+        // Aviso por correo sin demorar la respuesta al cliente.
+        notifyNewLead(row).catch((e) => console.error("lead: aviso por correo falló", e));
+      }
     } catch (e) {
       console.error("lead: supabase no disponible", e);
     }

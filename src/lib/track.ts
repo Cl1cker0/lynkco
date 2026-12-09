@@ -41,6 +41,8 @@ export function captureUtm() {
       localStorage.setItem("lk_last_touch", JSON.stringify(found));
     }
     if (!localStorage.getItem("lk_landing")) localStorage.setItem("lk_landing", window.location.pathname);
+    const ref = document.referrer;
+    if (ref && !ref.includes(window.location.host) && !localStorage.getItem("lk_ref")) localStorage.setItem("lk_ref", ref);
   } catch {
     /* almacenamiento bloqueado: seguimos sin UTM */
   }
@@ -54,7 +56,7 @@ export function readAttribution(): Record<string, string> {
       ...last,
       first_touch: Object.values(first).join(" / "),
       landing: localStorage.getItem("lk_landing") || "",
-      referrer: document.referrer || "",
+      referrer: localStorage.getItem("lk_ref") || document.referrer || "",
     };
   } catch {
     return {};

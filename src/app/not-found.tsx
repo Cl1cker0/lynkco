@@ -1,9 +1,14 @@
 import Link from "next/link";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata = { title: "Página no encontrada", robots: { index: false } };
 
 export default function NotFound() {
   return (
+    <>
+    <SiteHeader />
+    <main id="contenido">
     <section className="flex min-h-[80svh] items-end pt-[calc(var(--nav-h)+56px)]">
       <div className="container-site flex flex-col gap-8 pb-24 md:pb-32">
         <p className="figure-num text-[length:var(--text-giant)] leading-none text-rule" aria-hidden="true">404</p>
@@ -17,5 +22,8 @@ export default function NotFound() {
         </div>
       </div>
     </section>
+    </main>
+    <SiteFooter />
+    </>
   );
 }
