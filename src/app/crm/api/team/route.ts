@@ -1,24 +1,11 @@
-import { execFile } from "node:child_process";
 import crypto from "node:crypto";
-import { promisify } from "node:util";
-import { authAdmin, encrypt, fail, forgetSessions, HttpError, requireUser, sb } from "@/lib/crm/server";
+import { authAdmin, fail, forgetSessions, HttpError, requireUser, sb } from "@/lib/crm/server";
+import { createMailbox, setPassword } from "@/lib/crm/mox";
 import type { Perfil } from "@/lib/crm/constants";
 
 // Gestión del equipo (solo administradores): asesores, roles, accesos a buzones y buzones nuevos.
-const run = promisify(execFile);
-const MOX = process.env.MOX_BIN || "/home/mox/mox";
 const COLORS = ["#13f8c7", "#9ab8ff", "#ffc773", "#ff8fa3", "#b9a6ff", "#7fe0a7", "#ffd6a0", "#8fd3ff"];
 const genPass = () => crypto.randomBytes(18).toString("base64").replace(/[^a-zA-Z0-9]/g, "").slice(0, 16);
-
-async function createMailbox(localpart: string, nombre: string, pass: string) {
-  const address = `${localpart}@lynkco.bo`;
-  await run(/*turbopackIgnore: true*/ MOX, ["config", "account", "add", localpart, address], { cwd: "/home/mox", timeout: 15000 });
-  const child = execFile(/*turbopackIgnore: true*/ MOX, ["setaccountpassword", localpart], { cwd: "/home/mox", timeout: 15000 });
-  child.stdin?.end(`${pass}\n${pass}\n`);
-  await new Promise<void>((ok, ko) => child.on("exit", (c) => (c === 0 ? ok() : ko(new Error("setaccountpassword " + c)))));
-  await sb("buzones", { method: "POST", prefer: "resolution=merge-duplicates", body: JSON.stringify({ direccion: address, nombre, clave_cifrada: encrypt(pass) }) });
-  return address;
-}
 
 export async function GET(req: Request) {
   try {
@@ -93,7 +80,9 @@ export async function PATCH(req: Request) {
     let password: string | undefined;
     if (b.resetPassword) {
       password = genPass();
-      await authAdmin(`users/${id}`, { method: "PUT", body: JSON.stringify({ password }) });
+      const [p] = await sb<{ correo: string }[]>(`perfiles?select=correo&id=eq.${id}`);
+      if (!p) throw new HttpError(404, "Usuario no encontrado");
+      await setPassword(id, p.correo, password);
     }
     if (Array.isArray(b.buzones)) {
       await sb(`buzon_accesos?perfil_id=eq.${id}`, { method: "DELETE" });

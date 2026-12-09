@@ -34,11 +34,15 @@ export function SettingsView() {
     if (pw.a.length < 8) return toast({ tone: "error", title: "Mínimo 8 caracteres" });
     if (pw.a !== pw.b) return toast({ tone: "error", title: "Las contraseñas no coinciden" });
     setPwBusy(true);
-    const { error } = await supa().auth.updateUser({ password: pw.a });
+    try {
+      await api("password", { method: "POST", body: JSON.stringify({ password: pw.a }) });
+    } catch (e) {
+      setPwBusy(false);
+      return toast({ tone: "error", title: "No se pudo cambiar", body: e instanceof Error ? e.message : undefined });
+    }
     setPwBusy(false);
-    if (error) return toast({ tone: "error", title: "No se pudo cambiar", body: error.message });
     setPw({ a: "", b: "" });
-    toast({ tone: "ok", title: "Contraseña actualizada" });
+    toast({ tone: "ok", title: "Contraseña actualizada", body: "Usa la misma en el CRM y en tu correo (Outlook, Gmail, iPhone)." });
   }
 
   const defaultSig = `${perfil.nombre}\nLynk & Co Bolivia${perfil.telefono ? `\n${perfil.telefono}` : ""}\nlynkco.bo`;
@@ -87,7 +91,8 @@ export function SettingsView() {
         </section>
 
         <section className="crm-card p-5 md:p-7">
-          <h2 className="text-[length:var(--text-md)]">Contraseña del CRM</h2>
+          <h2 className="text-[length:var(--text-md)]">Contraseña</h2>
+          <p className="mt-1 text-[length:var(--text-sm)] text-muted">Es una sola: la usas para entrar al CRM y para tu correo en Outlook, Gmail o el iPhone. Al cambiarla aquí se cambia en todos lados.</p>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             <input className="crm-input" type="password" placeholder="Nueva contraseña" autoComplete="new-password" value={pw.a} onChange={(e) => setPw({ ...pw, a: e.target.value })} />
             <input className="crm-input" type="password" placeholder="Repite la contraseña" autoComplete="new-password" value={pw.b} onChange={(e) => setPw({ ...pw, b: e.target.value })} />
