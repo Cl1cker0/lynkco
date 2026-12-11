@@ -76,7 +76,7 @@ export function SiteFooter() {
             <p>Imágenes de referencia. Equipamiento según versión.</p>
           </div>
           <p className="shrink-0">
-            Made by{" "}
+            Hecho por{" "}
             <a href="https://santacruzweb.org" target="_blank" rel="noopener" className="link-underline font-bold text-ink-2 hover:text-ink">
               Santa Cruz Web
             </a>
