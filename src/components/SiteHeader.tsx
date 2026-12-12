@@ -8,7 +8,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 
 const mobileLinks = [
   { href: "/", label: "Inicio" },
-  { href: "/z20", label: "Lynk & Co Z20", note: "100 % eléctrico", img: "/media/home/z20-card.webp", w: 1234, h: 395 },
+  { href: "/z20", label: "Lynk & Co Z20", note: "100 % eléctrico", img: "/media/home/z20-card-blanco.webp", w: 1116, h: 390 },
   { href: "/08", label: "Lynk & Co 08", note: "Híbrido enchufable", img: "/media/home/08-card.webp", w: 1504, h: 533 },
   { href: "/test-drive", label: "Test Drive" },
   { href: "/showrooms", label: "Showrooms y Servicio" },

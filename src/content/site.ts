@@ -37,7 +37,7 @@ export const nav = [
     label: "Modelos",
     href: "/z20",
     children: [
-      { label: "Lynk & Co Z20", note: "100 % eléctrico", href: "/z20", img: "/media/home/z20-card.webp", w: 1234, h: 395 },
+      { label: "Lynk & Co Z20", note: "100 % eléctrico", href: "/z20", img: "/media/home/z20-card-blanco.webp", w: 1116, h: 390 },
       { label: "Lynk & Co 08", note: "Híbrido enchufable", href: "/08", img: "/media/home/08-card.webp", w: 1504, h: 533 },
     ],
   },
