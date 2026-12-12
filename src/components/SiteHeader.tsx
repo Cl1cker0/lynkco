@@ -165,18 +165,39 @@ export function SiteHeader() {
                   <div
                     id="menu-modelos"
                     hidden={!modelsOpen}
-                    className="absolute left-1/2 top-full mt-3 w-80 -translate-x-1/2 rounded-[var(--radius-card)] border border-rule bg-paper-2 p-2"
+                    className="absolute left-1/2 top-full mt-3 w-[36rem] -translate-x-1/2 animate-[menu-drop_.32s_cubic-bezier(.16,1,.3,1)] rounded-[var(--radius-card)] border border-rule bg-paper-2 p-2 shadow-[0_24px_60px_-20px_rgb(0_0_0/.7)]"
                   >
-                    {item.children.map((c) => (
-                      <Link
-                        key={c.href}
-                        href={c.href}
-                        className="flex items-baseline justify-between gap-4 rounded-[8px] px-3 py-3 transition-colors duration-[var(--dur-short)] hover:bg-paper-3"
-                      >
-                        <span className="whitespace-nowrap font-bold text-ink">{c.label}</span>
-                        <span className="whitespace-nowrap text-[var(--text-xs)] text-muted">{c.note}</span>
-                      </Link>
-                    ))}
+                    <div className="grid grid-cols-2 gap-2">
+                      {item.children.map((c) => (
+                        <Link
+                          key={c.href}
+                          href={c.href}
+                          aria-current={pathname.startsWith(c.href) ? "page" : undefined}
+                          className="group relative flex flex-col gap-4 overflow-hidden rounded-[10px] bg-paper-3/40 px-4 pb-4 pt-6 transition-colors duration-[var(--dur-short)] hover:bg-paper-3 aria-[current=page]:bg-paper-3"
+                        >
+                          <span className="flex h-24 items-end justify-center">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={c.img}
+                              alt=""
+                              width={c.w}
+                              height={c.h}
+                              loading="lazy"
+                              className="max-h-full w-full object-contain transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:translate-x-1.5 group-hover:scale-[1.04]"
+                            />
+                          </span>
+                          <span className="flex items-end justify-between gap-3">
+                            <span className="flex flex-col gap-0.5">
+                              <span className="whitespace-nowrap font-bold text-ink">{c.label}</span>
+                              <span className="whitespace-nowrap text-[var(--text-xs)] text-muted">{c.note}</span>
+                            </span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" className="mb-0.5 shrink-0 text-muted transition-[transform,color] duration-[var(--dur-short)] group-hover:translate-x-0.5 group-hover:text-accent">
+                              <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                            </svg>
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </li>
               ) : (
