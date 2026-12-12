@@ -130,7 +130,7 @@ const z20: Model = {
   ],
   paints: [
     { slug: "beige", name: "Beige", swatch: "#cfc3ae", glow: "oklch(70% 0.04 80)", image: "/media/z20/colors/ext-beige.webp", alt: "Lynk & Co Z20 beige, vista lateral" },
-    { slug: "plata", name: "Plata", swatch: "#c9ccd0", glow: "oklch(78% 0.01 250)", image: "/media/z20/colors/ext-plata.webp", alt: "Lynk & Co Z20 plata, vista lateral" },
+    { slug: "plata", name: "Plata", swatch: "#c9ccd0", glow: "oklch(78% 0.01 250)", image: "/media/z20/colors/ext-plata-v2.webp", alt: "Lynk & Co Z20 plata, vista lateral" },
     { slug: "blanco", name: "Blanco", swatch: "#eeeeec", glow: "oklch(90% 0.005 90)", image: "/media/z20/colors/ext-blanco.webp", alt: "Lynk & Co Z20 blanco, vista lateral" },
     { slug: "gris", name: "Gris", swatch: "#6f7479", glow: "oklch(55% 0.01 250)", image: "/media/z20/colors/ext-gris.webp", alt: "Lynk & Co Z20 gris, vista lateral" },
   ],
