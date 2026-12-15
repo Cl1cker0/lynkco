@@ -11,7 +11,7 @@ import { WipHomeRest } from "@/components/wip/Wip";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  ...share("/", "home", "Lynk & Co Bolivia | Lo extraordinario ha llegado", "Sitio oficial de Lynk & Co en Bolivia. Z20 100 % eléctrico y 08 híbrido enchufable, con el respaldo de General Automotors. Agenda tu test drive."),
+  ...share("/", "home", "Lynk & Co Bolivia | Lo extraordinario ha llegado", "Lynk & Co en Bolivia. Z20 100 % eléctrico y 08 híbrido enchufable, con el respaldo de General Automotors. Agenda tu test drive."),
 };
 
 export default function Home() {

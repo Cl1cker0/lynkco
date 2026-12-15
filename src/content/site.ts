@@ -6,7 +6,7 @@ export const site = {
   name: "Lynk & Co Bolivia",
   url: "https://lynkco.bo",
   description:
-    "Sitio oficial de Lynk & Co en Bolivia. Z20 100 % eléctrico y 08 híbrido enchufable, con el respaldo de General Automotors.",
+    "Lynk & Co en Bolivia. Z20 100 % eléctrico y 08 híbrido enchufable, con el respaldo de General Automotors.",
   // Número nacional de WhatsApp Business: pendiente (Harrison lo envía la próxima semana).
   // Formato internacional sin "+" ni espacios, p. ej. "59170000000".
   whatsappNumber: "",
