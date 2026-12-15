@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <article className="container-site max-w-[72ch] pb-24 pt-[calc(var(--nav-h)+56px)] [&_h2]:mt-10 [&_h2]:text-[length:var(--text-lg)] [&_p]:mt-4 [&_p]:text-ink-2 [&_p]:leading-[1.7]">
       <h1 className="text-[length:var(--text-3xl)]">Política de privacidad</h1>
-      <p>Este sitio es operado por General Automotors, representante oficial de Lynk & Co en Bolivia.</p>
+      <p>Este sitio es operado por General Automotors.</p>
       <h2>Qué datos pedimos</h2>
       <p>En los formularios de cotización y test drive pedimos tu nombre, celular, ciudad y el modelo que te interesa. El correo, la fecha preferida y los comentarios son opcionales.</p>
       <h2>Para qué los usamos</h2>

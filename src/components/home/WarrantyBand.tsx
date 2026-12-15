@@ -96,9 +96,9 @@ export function WarrantyBand() {
             <img src="/media/brand/ga-logo-horizontal-white.webp" alt="General Automotors" width={600} height={150} loading="lazy" className="h-auto w-[9.5rem] md:w-[12rem]" />
             <span aria-hidden="true" className="hidden h-10 w-px bg-rule sm:block" />
             <p className="text-[var(--text-xs)] font-bold uppercase leading-relaxed tracking-[0.24em] text-ink-2">
-              Representante oficial
+              Con el respaldo de
               <br />
-              en Bolivia
+              General Automotors
             </p>
           </div>
           <Link href="/showrooms?tipo=servicio" className="btn btn-ghost self-start md:self-auto">Ver centros de servicio</Link>

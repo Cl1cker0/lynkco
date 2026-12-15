@@ -1,6 +1,6 @@
 # Lynk & Co Bolivia
 
-> Sitio oficial de Lynk & Co en Bolivia. General Automotors es el representante oficial de Lynk & Co en Bolivia, con 8 showrooms y 4 centros de servicio técnico en Santa Cruz, El Alto, La Paz, Cochabamba y Potosí.
+> Sitio oficial de Lynk & Co en Bolivia. Con el respaldo de General Automotors: 8 showrooms y 4 centros de servicio técnico en Santa Cruz, El Alto, La Paz, Cochabamba y Potosí.
 
 ## Modelos
 - [Lynk & Co Z20](/z20): SUV compacto 100 % eléctrico, tracción trasera. Versiones 430 Pro (430 km, 235 HP, 51 kWh) y 530 Pro (530 km, 335 HP, 61 kWh). Carga rápida DC de 150 kW. Incluye instalación gratuita del cargador en casa.

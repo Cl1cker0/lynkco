@@ -138,7 +138,7 @@ export const directionsHref = (q: string) => `https://www.google.com/maps/dir/?a
 
 export const supportMessage = {
   title: "Respaldo nacional. Siempre cerca de ti.",
-  body: "8 showrooms y 4 centros de servicio técnico, con el respaldo de General Automotors, representante oficial de Lynk & Co en Bolivia.",
+  body: "8 showrooms y 4 centros de servicio técnico, con el respaldo de General Automotors.",
 };
 
 export function whatsappHref(message: string) {

@@ -25,7 +25,7 @@ export function SiteFooter() {
           <div className="flex flex-col gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/media/brand/ga-logo-horizontal-white.webp" alt="General Automotors" width={900} height={248} className="h-auto w-[200px] self-start" />
-            <p className="text-[var(--text-sm)] text-ink-2">Representante oficial en Bolivia</p>
+            <p className="text-[var(--text-sm)] text-ink-2">Con el respaldo de General Automotors</p>
           </div>
         </div>
 
@@ -72,7 +72,7 @@ export function SiteFooter() {
       <div className="container-site">
         <div className="flex flex-col gap-4 border-t border-rule py-6 pb-24 text-[var(--text-xs)] text-muted md:flex-row md:items-end md:justify-between md:gap-8 md:pb-6 md:pr-20">
           <div className="flex flex-col gap-2">
-            <p>© 2026 Lynk & Co Bolivia. General Automotors, representante oficial de Lynk & Co en Bolivia.</p>
+            <p>© 2026 Lynk & Co Bolivia. Con el respaldo de General Automotors.</p>
             <p>Imágenes de referencia. Equipamiento según versión.</p>
           </div>
           <p className="shrink-0">
