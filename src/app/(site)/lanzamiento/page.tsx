@@ -3,15 +3,16 @@ import type { Metadata } from "next";
 // Video del evento de lanzamiento. Se abre con el QR que reciben en fábrica:
 // launchevent.lynkco.bo (ver proxy.ts) o lynkco.bo/lanzamiento.
 export const metadata: Metadata = {
-  title: "Evento de lanzamiento | Lynk & Co Bolivia",
+  alternates: { canonical: "/lanzamiento" },
+  title: "Evento de lanzamiento",
   description: "Video del evento de lanzamiento de Lynk & Co en Bolivia.",
   robots: { index: false, follow: false },
 };
 
 export default function Lanzamiento() {
   return (
-    <main className="flex min-h-svh flex-col items-center justify-center gap-8 bg-black px-4 py-10">
-      <img src="/media/brand/lynkco-logo-white.svg" alt="Lynk & Co" className="h-6 w-auto" />
+    <section className="container-site flex flex-col items-center gap-8 pb-24 pt-[calc(var(--nav-h)+56px)]">
+      <h1 className="text-center text-[length:var(--text-3xl)]">Evento de lanzamiento</h1>
       <video
         className="w-full max-w-5xl rounded-md bg-black"
         src="/media/lanzamiento/lanzamiento.mp4"
@@ -22,9 +23,9 @@ export default function Lanzamiento() {
         width={1024}
         height={576}
       />
-      <a href="/media/lanzamiento/lanzamiento.mp4" download className="text-sm text-white/60 underline underline-offset-4">
+      <a href="/media/lanzamiento/lanzamiento.mp4" download className="link-underline text-sm text-ink-2">
         Descargar video
       </a>
-    </main>
+    </section>
   );
 }
