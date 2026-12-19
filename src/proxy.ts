@@ -17,6 +17,11 @@ export function proxy(req: NextRequest) {
     if (pathname.startsWith("/crm") || /\.[a-z0-9]{2,5}$/i.test(pathname)) return NextResponse.next();
     return interna(req, `/crm${pathname === "/" ? "" : pathname}`);
   }
+  // launchevent.lynkco.bo: el video del evento de lanzamiento (QR para fábrica).
+  if (host.startsWith("launchevent.")) {
+    if (pathname.startsWith("/lanzamiento") || /\.[a-z0-9]{2,5}$/i.test(pathname)) return NextResponse.next();
+    return interna(req, "/lanzamiento");
+  }
   if ((pathname === "/crm" || pathname.startsWith("/crm/")) && process.env.NODE_ENV === "production" && !host.endsWith("localhost")) {
     return interna(req, "/no-encontrada");
   }
