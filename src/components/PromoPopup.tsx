@@ -15,6 +15,8 @@ export function PromoPopup() {
   useEffect(() => {
     if (!popup.enabled) return;
     if (pathname.startsWith("/cotizar") || pathname.startsWith("/test-drive")) return;
+    // Video del lanzamiento (QR para fábrica): sin pop-up. En launchevent.lynkco.bo la ruta visible es "/".
+    if (pathname.startsWith("/lanzamiento") || window.location.hostname.startsWith("launchevent.")) return;
     let seen = false;
     try {
       seen = sessionStorage.getItem("lk_popup_seen") === "1";
