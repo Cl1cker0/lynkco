@@ -7,9 +7,9 @@ export const site = {
   url: "https://lynkco.bo",
   description:
     "Lynk & Co en Bolivia. Z20 100 % eléctrico y 08 híbrido enchufable, con el respaldo de General Automotors.",
-  // Número nacional de WhatsApp Business: pendiente (Harrison lo envía la próxima semana).
+  // Número nacional de WhatsApp Business (Harrison, 21/12/2026).
   // Formato internacional sin "+" ni espacios, p. ej. "59170000000".
-  whatsappNumber: "",
+  whatsappNumber: "59169051996",
   email: "contacto@lynkco.bo",
   social: [
     { name: "Facebook", href: "https://www.facebook.com/lynkcobolivia" },
