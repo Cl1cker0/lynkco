@@ -12,7 +12,7 @@ export const site = {
   whatsappNumber: "59169051996",
   email: "contacto@lynkco.bo",
   social: [
-    { name: "Facebook", href: "https://www.facebook.com/lynkcobolivia" },
+    { name: "Facebook", href: "https://www.facebook.com/lynkco.bo" },
     { name: "Instagram", href: "https://www.instagram.com/lynkcobolivia/" },
     { name: "TikTok", href: "https://www.tiktok.com/@lynkcobolivia" },
     { name: "YouTube", href: "https://www.youtube.com/@LynkCoBolivia" },
