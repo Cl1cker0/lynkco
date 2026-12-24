@@ -13,6 +13,11 @@ const SMTP_PORT = Number(process.env.MAIL_SMTP_PORT || 1587);
 
 export type Cred = { user: string; pass: string; nombre?: string };
 
+// contacto@ es un alias de Mox que entrega en varios buzones, y los alias no pueden iniciar sesión:
+// se entra con la dirección propia del buzón y se sigue enviando como contacto@.
+const LOGIN: Record<string, string> = { "contacto@lynkco.bo": "buzon-contacto@lynkco.bo" };
+const loginDe = (user: string) => LOGIN[user.toLowerCase()] ?? user;
+
 // ===== Conexiones IMAP reutilizadas por buzón =====
 type Slot = { client: ImapFlow; last: number; ready: Promise<ImapFlow> };
 const pool = new Map<string, Slot>();
@@ -23,7 +28,7 @@ function connect(cred: Cred): Slot {
     port: IMAP_PORT,
     secure: false,
     doSTARTTLS: false,
-    auth: { user: cred.user, pass: cred.pass },
+    auth: { user: loginDe(cred.user), pass: cred.pass },
     logger: false,
     disableAutoIdle: true,
     connectionTimeout: 8000,
@@ -386,7 +391,7 @@ export async function send(cred: Cred, msg: Outgoing) {
     port: SMTP_PORT,
     secure: false,
     ignoreTLS: true,
-    auth: { user: cred.user, pass: cred.pass },
+    auth: { user: loginDe(cred.user), pass: cred.pass },
     connectionTimeout: 8000,
   });
   const envelope = { from: cred.user, to: [...msg.to, ...(msg.cc || []), ...(msg.bcc || [])] };
